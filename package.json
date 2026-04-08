@@ -1,0 +1,30 @@
+{
+  "name": "claude-envoy",
+  "version": "0.1.0",
+  "description": "MCP server that dispatches Claude Code agents to any local or remote directory",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun server.ts",
+    "dev": "bun --watch server.ts"
+  },
+  "author": "Michael Slain",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/michaelslain/claude-envoy"
+  },
+  "keywords": [
+    "claude-code",
+    "mcp",
+    "dispatch",
+    "multi-agent",
+    "ssh"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

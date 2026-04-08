@@ -1,0 +1,10 @@
+{
+  "name": "claude-envoy",
+  "description": "Dispatch Claude Code agents to any local or remote directory",
+  "version": "0.1.0",
+  "author": {
+    "name": "Michael Slain"
+  },
+  "repository": "https://github.com/michaelslain/claude-envoy",
+  "license": "MIT"
+}
